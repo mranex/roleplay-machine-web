@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roleplay Machine — Instant Situation Roleplay &amp; AI Forge for Android (BYOK)</title>
+  <meta name="description" content="100% local-first Android BYOK client built for unpredictable Situation Roleplay. Plug in your API key, roll wild scenarios in AI Forge, and play immediately. Zero servers. Zero ads." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/"><span class="brand-dot"></span>Roleplay Machine</a>
+      <nav class="nav-links">
+        <a href="#features" data-en="Features" data-vi="Tính năng">Features</a>
+        <a href="#quickstart" data-en="Free API Key" data-vi="Lấy Key Free">Free API Key</a>
+        <a href="/privacy" data-en="Privacy" data-vi="Bảo mật">Privacy</a>
+        <a href="/terms" data-en="Terms" data-vi="Điều khoản">Terms</a>
+        <button id="langToggle" class="lang-btn" type="button">VI</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="pill" data-en="Android 11+ · 100% Local-First BYOK · 0 Server · 0 Ads" data-vi="Android 11+ · 100% Cục bộ BYOK · 0 Server · 0 Quảng cáo">
+          Android 11+ · 100% Local-First BYOK · 0 Server · 0 Ads
+        </div>
+        <h1>
+          <span class="gradient-text" data-en="Instant, Unpredictable Situation Roleplay." data-vi="Nhập Vai Tình Huống Ngẫu Nhiên & Điên Rồ Ngay Lập Tức.">
+            Instant, Unpredictable Situation Roleplay.
+          </span>
+        </h1>
+        <p class="hero-sub" data-en="Not another card-hoarding clone. Plug in any API key (free Gemini works great), hit AI Forge to roll wild 200-turn scenarios from scratch, and drop straight into the chaos. Try immediately with built-in Offline Demo Mode." data-vi="Không phải bản sao đi săn thẻ dài dòng. Chỉ cần cắm API key (dùng Gemini miễn phí cực ngon), bấm Lò Đúc AI Forge để roll ra tình huống xoắn não 200 lượt và vào vai ngay lập tức. Có sẵn chế độ Demo Offline để thử không cần key.">
+          Not another card-hoarding clone. Plug in any API key (free Gemini works great), hit AI Forge to roll wild 200-turn scenarios from scratch, and drop straight into the chaos. Try immediately with built-in Offline Demo Mode.
+        </p>
+        <div class="cta-row">
+          <!-- Replace href with your live itch.io or GitHub Releases APK URL -->
+          <a class="btn btn-primary" href="#download" data-en="Download Android APK (Free)" data-vi="Tải APK Android (Miễn phí)">
+            Download Android APK (Free)
+          </a>
+          <a class="btn btn-kofi" href="https://ko-fi.com/mranex161" target="_blank" rel="noopener" data-en="☕ Support on Ko-fi ($1+)" data-vi="☕ Mời cà phê trên Ko-fi ($1+)">
+            ☕ Support on Ko-fi ($1+)
+          </a>
+        </div>
+        <div class="meta-strip">
+          <span data-en="🔒 API keys encrypted in Android Keystore" data-vi="🔒 Khóa API mã hóa trong Android Keystore">🔒 API keys encrypted in Android Keystore</span>
+          <span data-en="⚡ Offline Demo Mode built-in" data-vi="⚡ Có sẵn chế độ Demo Offline">⚡ Offline Demo Mode built-in</span>
+          <span data-en="📦 Free .zip local backup anytime" data-vi="📦 Tự do xuất/nhập sao lưu .zip">📦 Free .zip local backup anytime</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <h2 data-en="Built for Situation Roleplay &amp; Creative Chaos" data-vi="Sinh ra cho Situation Roleplay &amp; Sáng tạo Tự do">Built for Situation Roleplay &amp; Creative Chaos</h2>
+        <p class="section-lead" data-en="Everything runs natively on your phone with Jetpack Compose + Room DB. Zero web-wrapper lag, zero subscriptions, and full creative control." data-vi="Chạy thuần Android native (Jetpack Compose + Room DB). Không lag web-wrapper, không phí tháng, toàn quyền kiểm soát.">
+          Everything runs natively on your phone with Jetpack Compose + Room DB. Zero web-wrapper lag, zero subscriptions, and full creative control.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <span class="badge">AI Forge Studio</span>
+            <h3 data-en="5-Piece Situation Premise &amp; Entropy Dice" data-vi="Lò Đúc Tình Huống 5 Mảnh &amp; Xúc Xắc Entropy">5-Piece Situation Premise &amp; Entropy Dice</h3>
+            <p data-en="Roll unpredictable Solo characters, 2–8 character Multi-Actor packs, Gacha pitches, reusable Scenes, and Worlds — complete with 3-layer 200-turn depth and built-in anti-cliché linting (yes, Elara &amp; Kael are banned by default)." data-vi="Roll nhanh nhân vật Solo, Gói Đa vai 2–8 người, quay Gacha ý tưởng, Dẫn cảnh dùng lại và Thế giới + Lorebook — chống văn dịch máy và cấm sẵn các tên AI sáo rỗng.">
+              Roll unpredictable Solo characters, 2–8 character Multi-Actor packs, Gacha pitches, reusable Scenes, and Worlds — complete with 3-layer 200-turn depth and built-in anti-cliché linting (yes, Elara &amp; Kael are banned by default).
+            </p>
+          </div>
+          <div class="card">
+            <span class="badge">1-on-1 &amp; Multi-Actor</span>
+            <h3 data-en="True Branching Trees &amp; Checkpoints" data-vi="Cây Nhánh Rẽ Thật &amp; Mốc Checkpoint">True Branching Trees &amp; Checkpoints</h3>
+            <p data-en="Swipe regenerated candidates, rewind to any turn without deleting alternate timelines, fork conversations at any checkpoint, and direct multi-character scenes cleanly." data-vi="Vuốt chọn nhiều bản nháp trả lời, quay lại bất kỳ mốc nào mà không mất nhánh cũ, nhân bản ván mới từ checkpoint và chơi Đa vai nhiều nhân vật.">
+              Swipe regenerated candidates, rewind to any turn without deleting alternate timelines, fork conversations at any checkpoint, and direct multi-character scenes cleanly.
+            </p>
+          </div>
+          <div class="card">
+            <span class="badge">Reading &amp; Themes</span>
+            <h3 data-en="5 Full-Skin Themes &amp; Novel Mode" data-vi="5 Gói Full-Skin &amp; Chế Độ Tiểu Thuyết">5 Full-Skin Themes &amp; Novel Mode</h3>
+            <p data-en="Switch instantly between Astral Night, Obsidian, Parchment, Sakura Dusk, and Cyber Emerald — plus Novel reading mode with Lora serif typography and customizable chat backgrounds." data-vi="Chuyển nhanh 5 giao diện toàn phần (Astral Night, Obsidian, Giấy Cổ Điển, Sakura Dusk, Cyber Emerald), Chế độ Tiểu thuyết phông Lora và tùy biến nền phòng chat.">
+              Switch instantly between Astral Night, Obsidian, Parchment, Sakura Dusk, and Cyber Emerald — plus Novel reading mode with Lora serif typography and customizable chat backgrounds.
+            </p>
+          </div>
+          <div class="card">
+            <span class="badge">BYOK Freedom</span>
+            <h3 data-en="Gemini Native + Any OpenAI-Compatible API" data-vi="Gemini Native + Mọi API Chuẩn OpenAI">Gemini Native + Any OpenAI-Compatible API</h3>
+            <p data-en="Connect Google Gemini (free tier!), OpenRouter, DeepSeek, OpenAI, or your local Ollama / LM Studio server. Transparent context-budget inspector included." data-vi="Kết nối Google Gemini (có gói miễn phí), OpenRouter, DeepSeek, OpenAI hoặc máy chủ Ollama / LM Studio cục bộ. Có bộ soi ngữ cảnh minh bạch.">
+              Connect Google Gemini (free tier!), OpenRouter, DeepSeek, OpenAI, or your local Ollama / LM Studio server. Transparent context-budget inspector included.
+            </p>
+          </div>
+          <div class="card">
+            <span class="badge">Skills &amp; Memory</span>
+            <h3 data-en="Modular Skills &amp; Auto Memory" data-vi="Kỹ Năng Mô-đun &amp; Bộ Nhớ Tự Động">Modular Skills &amp; Auto Memory</h3>
+            <p data-en="Attach modular narrative skills, pin key memories on the active branch, set Director Notes on the fly, and keep long scenarios coherent without bloat." data-vi="Gắn kỹ năng dẫn truyện linh hoạt, ghim ký ức quan trọng theo đúng nhánh, viết Ghi chú Đạo diễn tức thì giúp truyện dài không lạc nhịp.">
+              Attach modular narrative skills, pin key memories on the active branch, set Director Notes on the fly, and keep long scenarios coherent without bloat.
+            </p>
+          </div>
+          <div class="card">
+            <span class="badge">100% Private</span>
+            <h3 data-en="Zero Servers. Zero Ads. Zero Tracking." data-vi="Không Server. Không Quảng Cáo. Không Theo Dõi.">Zero Servers. Zero Ads. Zero Tracking.</h3>
+            <p data-en="No login wall. Your stories stay in your phone's local Room DB, API keys live in Android Keystore, and full .zip backups are always free." data-vi="Không cần đăng nhập. Mọi câu chuyện lưu cục bộ trên máy, khóa API mã hóa trong Keystore, xuất sao lưu .zip miễn phí trọn đời.">
+              No login wall. Your stories stay in your phone's local Room DB, API keys live in Android Keystore, and full .zip backups are always free.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <div class="container">
+        <h2 data-en="Start Playing in 60 Seconds (Free Gemini API Key)" data-vi="Vào Vai Sau 60 Giây (API Key Gemini Miễn Phí)">Start Playing in 60 Seconds (Free Gemini API Key)</h2>
+        <p class="section-lead" data-en="No credit card needed. You can also skip straight into Offline Demo Mode first to explore the UI." data-vi="Không cần thẻ ngân hàng. Bạn cũng có thể bấm chế độ Demo Offline để thử giao diện trước ngay khi mở app.">
+          No credit card needed. You can also skip straight into Offline Demo Mode first to explore the UI.
+        </p>
+        <div class="steps">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3 data-en="Grab a Free Key" data-vi="Tạo Key Miễn Phí">Grab a Free Key</h3>
+            <p data-en="Sign in to Google AI Studio (aistudio.google.com) and click Create API Key." data-vi="Vào Google AI Studio (aistudio.google.com) và bấm Create API Key (miễn phí).">
+              Sign in to Google AI Studio (<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a>) and click <strong>Create API Key</strong>.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3 data-en="Paste in Profile → Provider" data-vi="Dán vào Hồ sơ → Provider">Paste in Profile → Provider</h3>
+            <p data-en="Tap +, pick the Google Gemini preset, paste your key, Save, then tap Test Connection to auto-add models like gemini-2.5-flash." data-vi="Bấm +, chọn preset Google Gemini, dán khóa, bấm Lưu rồi Kiểm tra kết nối để thêm model (vd gemini-2.5-flash).">
+              Tap <strong>+</strong>, pick the <strong>Google Gemini</strong> preset, paste your key, Save, then tap <strong>Test Connection</strong> to add models like <code>gemini-2.5-flash</code>.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3 data-en="Roll AI Forge &amp; Play" data-vi="Bấm Lò Đúc &amp; Chơi Ngay">Roll AI Forge &amp; Play</h3>
+            <p data-en="Open AI Forge from the center + button, tap the Entropy Dice for a wild premise, forge in one tap, and jump straight into the scene." data-vi="Mở Lò Đúc AI từ nút + giữa màn hình, bấm Xúc xắc để roll tình huống dị, đúc thẻ và nhảy vào nhập vai ngay.">
+              Open <strong>AI Forge</strong> from the center <strong>+</strong> button, tap the Entropy Dice for a wild premise, forge in one tap, and jump straight into the scene.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="container">
+        <div class="card" style="text-align:center; padding:32px 24px;">
+          <h2 data-en="Download Roleplay Machine (Open Beta APK)" data-vi="Tải Roleplay Machine (Bản Open Beta APK)">Download Roleplay Machine (Open Beta APK)</h2>
+          <p class="section-lead" style="margin:0 auto 22px;" data-en="Free, unlimited open-beta build for Android 11–15 (RM-Lite v1.0). Feedback &amp; bug reports are hugely appreciated!" data-vi="Bản Open Beta miễn phí không giới hạn cho Android 11–15 (RM-Lite v1.0). Mọi góp ý và báo lỗi đều cực kỳ quý giá!">
+            Free, unlimited open-beta build for Android 11–15 (RM-Lite v1.0). Feedback &amp; bug reports are hugely appreciated!
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://mranex.itch.io/roleplay-machine" target="_blank" rel="noopener" data-en="Download on itch.io (APK)" data-vi="Tải APK trên itch.io">
+              Download on itch.io (APK)
+            </a>
+            <a class="btn btn-secondary" href="mailto:mranex@mranex.com?subject=Roleplay%20Machine%20Feedback" data-en="Send Feedback / Bug Report" data-vi="Gửi góp ý / Báo lỗi">
+              Send Feedback / Bug Report
+            </a>
+            <a class="btn btn-kofi" href="https://ko-fi.com/mranex161" target="_blank" rel="noopener" data-en="☕ Tip on Ko-fi ($1+)" data-vi="☕ Ủng hộ trên Ko-fi ($1+)">
+              ☕ Tip on Ko-fi ($1+)
+            </a>
+          </div>
+          <p style="font-size:0.84rem; color:var(--text-muted); margin-top:14px;" data-en="Package ID: com.mranex.roleplaymachine · Permissions: INTERNET &amp; ACCESS_NETWORK_STATE only." data-vi="Package ID: com.mranex.roleplaymachine · Chỉ yêu cầu quyền INTERNET &amp; ACCESS_NETWORK_STATE.">
+            Package ID: <code>com.mranex.roleplaymachine</code> · Permissions: <code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code> only.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 mranex · <a href="mailto:mranex@mranex.com">mranex@mranex.com</a></span>
+      <div>
+        <a href="/privacy">Privacy Policy</a> ·
+        <a href="/terms">Terms &amp; BYOK Disclaimer</a> ·
+        <a href="https://ko-fi.com/mranex161" target="_blank" rel="noopener">Ko-fi</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var lang = 'en';
+      var btn = document.getElementById('langToggle');
+      function applyLang(next) {
+        lang = next;
+        document.documentElement.lang = lang;
+        btn.textContent = lang === 'en' ? 'VI' : 'EN';
+        document.querySelectorAll('[data-en][data-vi]').forEach(function (el) {
+          el.textContent = el.getAttribute(lang === 'en' ? 'data-en' : 'data-vi');
+        });
+      }
+      btn.addEventListener('click', function () {
+        applyLang(lang === 'en' ? 'vi' : 'en');
+      });
+    })();
+  </script>
+</body>
+</html>
